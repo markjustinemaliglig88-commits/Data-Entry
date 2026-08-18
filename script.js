@@ -7,7 +7,7 @@ document.getElementById("saveButton").addEventListener("click", function() {
     const program = document.getElementById("program").value;
 
     if (!usn || !name || !program) {
-        alert("Mag Fill up ka ngani.");
+        alert("MAG FILL UP KA NGANI.");
         return;
     }
 
