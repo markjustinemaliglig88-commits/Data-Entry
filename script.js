@@ -27,7 +27,7 @@ document.getElementById("saveButton").addEventListener("click", function() {
     }) 
     .then(response => response.text()) 
     .then(result => { 
-        alert("NA-SAVE NA ANG STUDENT! ✅"); 
+        alert("OKS NA PEDE KANA MATULOG"); 
     }) 
     .catch(error => { 
         alert("Error: " + error); 
